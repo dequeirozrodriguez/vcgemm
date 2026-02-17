@@ -1,0 +1,128 @@
+{
+  "environment": {
+    "python_version": "3.12.3",
+    "numpy_version": "2.4.1",
+    "platform": "Linux-4.4.0-x86_64-with-glibc2.39",
+    "cpu": "unknown",
+    "kernel": "4.4.0",
+    "vcgemm_version": "0.1.0",
+    "blas_name": "scipy-openblas",
+    "blas_version": "0.3.30",
+    "vcgemm_threads": 2,
+    "vcgemm_compiler": "gcc 13.3.0",
+    "l3_MB": 96
+  },
+  "dtype": "<class 'numpy.float32'>",
+  "iterations": 30,
+  "warmup": 5,
+  "results": [
+    {
+      "N": 128,
+      "mem_MB": 0.2,
+      "fits_L3": true,
+      "vcgemm": {
+        "median_gflops": 48.62,
+        "p1_gflops": 37.25,
+        "p99_gflops": 54.16,
+        "median_ms": 0.09
+      },
+      "numpy": {
+        "median_gflops": 132.42,
+        "p1_gflops": 88.12,
+        "p99_gflops": 153.87,
+        "median_ms": 0.03
+      },
+      "speedup": 0.367
+    },
+    {
+      "N": 256,
+      "mem_MB": 0.8,
+      "fits_L3": true,
+      "vcgemm": {
+        "median_gflops": 72.82,
+        "p1_gflops": 65.98,
+        "p99_gflops": 75.42,
+        "median_ms": 0.46
+      },
+      "numpy": {
+        "median_gflops": 310.52,
+        "p1_gflops": 242.17,
+        "p99_gflops": 340.74,
+        "median_ms": 0.11
+      },
+      "speedup": 0.235
+    },
+    {
+      "N": 512,
+      "mem_MB": 3.0,
+      "fits_L3": true,
+      "vcgemm": {
+        "median_gflops": 102.89,
+        "p1_gflops": 17.82,
+        "p99_gflops": 107.24,
+        "median_ms": 2.61
+      },
+      "numpy": {
+        "median_gflops": 399.15,
+        "p1_gflops": 79.93,
+        "p99_gflops": 436.84,
+        "median_ms": 0.67
+      },
+      "speedup": 0.258
+    },
+    {
+      "N": 1024,
+      "mem_MB": 12.0,
+      "fits_L3": true,
+      "vcgemm": {
+        "median_gflops": 113.84,
+        "p1_gflops": 59.22,
+        "p99_gflops": 116.43,
+        "median_ms": 18.86
+      },
+      "numpy": {
+        "median_gflops": 474.08,
+        "p1_gflops": 296.78,
+        "p99_gflops": 488.32,
+        "median_ms": 4.53
+      },
+      "speedup": 0.24
+    },
+    {
+      "N": 1536,
+      "mem_MB": 27.0,
+      "fits_L3": true,
+      "vcgemm": {
+        "median_gflops": 115.15,
+        "p1_gflops": 87.18,
+        "p99_gflops": 117.63,
+        "median_ms": 62.94
+      },
+      "numpy": {
+        "median_gflops": 530.61,
+        "p1_gflops": 410.59,
+        "p99_gflops": 560.47,
+        "median_ms": 13.66
+      },
+      "speedup": 0.217
+    },
+    {
+      "N": 2048,
+      "mem_MB": 48.0,
+      "fits_L3": true,
+      "vcgemm": {
+        "median_gflops": 163.51,
+        "p1_gflops": 124.14,
+        "p99_gflops": 178.45,
+        "median_ms": 105.07
+      },
+      "numpy": {
+        "median_gflops": 530.96,
+        "p1_gflops": 460.6,
+        "p99_gflops": 547.55,
+        "median_ms": 32.36
+      },
+      "speedup": 0.308
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# CMake generated files and directories
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CMakeUserPresets.json
+CTestTestfile.cmake
+Makefile
+*.cmake
+build/
+Build/
+*/build/
+*/Build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python virtual environment
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+
+# Python packaging / distribution
+dist/
+*.egg-info/
+*.egg
+
+# Documentation output
+docs/_build/
+docs/api/
+docs/html/
+docs/latex/
+
+# Benchmark / report outputs
+benchmark_report.html
+*.log
+
+# Coverage files
+*.gcda
+*.gcno
+*.gcov
+
+# Misc
+.DS_Store
+Thumbs.db
